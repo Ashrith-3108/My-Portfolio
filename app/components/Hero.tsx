@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { ArrowRight, FileText, Github, Linkedin } from "lucide-react"
+import { ArrowRight, Github, Linkedin } from "lucide-react"
 import TypewriterComponent from "typewriter-effect"
 
 const Hero = () => {
@@ -14,7 +14,7 @@ const Hero = () => {
           transition={{ duration: 0.5 }}
           className="text-5xl md:text-6xl font-bold mb-6"
         >
-          Hi, I'm Varikuntla Sai Manoj
+          Hi, I&#39;m Vavillapally Ashrith
         </motion.h1>
         <motion.div
           initial={{ opacity: 0, y: -20 }}
@@ -24,7 +24,7 @@ const Hero = () => {
         >
           <TypewriterComponent
             options={{
-              strings: ["Ai & Ml Engineer", "Web Developer", "Problem Solver"],
+              strings: ["Ai & Ml Engineer", "Full-Stack Developer", "Problem Solver"],
               autoStart: true,
               loop: true,
             }}
@@ -57,7 +57,7 @@ const Hero = () => {
           className="flex justify-center space-x-4"
         >
           <a
-            href="https://github.com/VARIKUNTLASAIMANOJ"
+            href="https://github.com/Ashrith-3108"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-600 hover:text-blue-500 transition-colors"
@@ -65,20 +65,12 @@ const Hero = () => {
             <Github size={24} />
           </a>
           <a
-            href="https://www.linkedin.com/in/varikuntla-sai-manoj-082b782b8/"
+            href="https://www.linkedin.com/in/vavillapally-ashrith-9823482a1/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-600 hover:text-blue-500 transition-colors"
           >
             <Linkedin size={24} />
-          </a>
-          <a
-            href="https://varikuntlasaimanojresume.tiiny.site/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-gray-600 hover:text-blue-500 transition-colors"
-          >
-            <FileText size={24} />
           </a>
 
         </motion.div>

@@ -8,7 +8,7 @@ import "./globals.css"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata = {
-  title: "VSM'S Portfolio",
+  title: "Ashrith's Portfolio",
   description: "Showcasing cutting-edge web development skills and projects",
 }
 

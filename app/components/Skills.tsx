@@ -4,13 +4,14 @@ import { motion } from "framer-motion"
 import { useInView } from "react-intersection-observer"
 
 const skills = [
-  { name: "Python", level: 90, color: "#61DAFB" },
-  { name: "Java", level: 60, color: "#000000" },
+  { name: "Java", level: 90, color: "#61DAFB" },
+  { name: "Python", level: 60, color: "#000000" },
   { name: "React", level: 75, color: "#3178C6" },
   { name: "Node.js", level: 60, color: "#339933" },
   { name: "CSS", level: 70, color: "#CC6699" },
   { name: "HTML", level: 80, color: "#FF3366" },
-  { name: "Flask", level: 85, color: "#FFFF00"},
+  { name: "UI/UX Design", level: 85, color: "#FFFF00"},
+  { name: "MongoDB", level: 80, color: "#FF3366" },
 ]
 
 const Skills = () => {

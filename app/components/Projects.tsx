@@ -8,36 +8,44 @@ import { useInView } from "react-intersection-observer"
 
 const projects = [
   {
-    title: "Flora-ID",
-    description: "It is a Machine Learning project based on a classification task. Features include Sepal-width, Sepal-height, Petal-width, and Petal-height. Predicted variables are species of the iris flower. Upon providing the sepal and petal measurements, the model will predict and display the image and details of the species..",
+    title: "Walmart Demand Forecasting System",
+    description: "A comprehensive demand forecasting system for Walmart stores using advanced machine learning models and current economic data. This project demonstrates end-to-end ML engineering with production-ready deployment capabilities.",
     image: "/project1.jpg",
-    github: "https://github.com/VARIKUNTLASAIMANOJ/VARIKUNTLASAIMANOJ.github.io",
-    live: "https://varikuntlasaimanoj.github.io/FLORA-ID/index%20(2).html",
+    github: "https://github.com/Ashrith-3108/Walmart-Demand-Forecasting-System",
+    live: "https://walmartdemandforecasting.streamlit.app/",
     category: "AI/ML Projects",
   },
   {
-    title: "ToxiDetect",
-    description: "Developed an AI-powered toxicity classification system using DistilBERT, enhancing detection of toxic comments (e.g., hate speech, threats) through natural language processing and deep learning techniques. Integrated features include text, audio, and image analysis, along with an intuitive web interface using Gradio for real-time predictions and a feedback mechanism for continuous improvement. Achieved high accuracy using metrics such as precision, recall.",
+    title: "Let's Chat",
+    description: "Let’s Chat is a real-time chat application built for seamless communication and smooth user interaction. It supports instant messaging, live user presence, emoji integration, and customizable user profiles. Powered by Socket.io, Firebase, and MongoDB, this chat platform offers fast, responsive, and reliable conversations with a clean modern UI.",
     image: "/project2.jpg",
-    github: "https://github.com/VARIKUNTLASAIMANOJ/ToxiDetect",
-    live: "#",
+    github: "https://github.com/Ashrith-3108/Lets-Chat",
+    live: "https://github.com/Ashrith-3108/Lets-Chat",
+    category: "Web App",
+  },
+  {
+    title: "Nova AI",
+    description: "Nova AI is an intelligent AI chatbot designed for knowledge assistance, and personalized conversations. It leverages Google Gemini API to generate smart responses, supports voice input, text-to-speech, PDF processing, and real-time weather updates.<br/>This multi-functional AI assistant comes with custom AI personas (Teacher, Friend, Expert, etc.), smart reply suggestions, and speech synthesis for an enhanced user experience.",
+    image: "/project3.jpg",
+    github: "https://github.com/Ashrith-3108/Nova-AI",
+    live: "https://nova-ai-mjappzzq7naudqp2hhmmje9.streamlit.app/",
     category: "AI/ML Projects",
   },
+  // {
+  //   title: "Project 4",
+  //   description: "Coming Soon....",
+  //   image: "/project4.jpg",
+  //   github: "https://github.com/yourusername/project4",
+  //   live: "https://project4.com",
+  //   category: "AI/ML Projects",
+  // },
   {
-    title: "Project 3",
-    description: "Coming Soon....",
-    image: "/project3.jpg",
-    github: "https://github.com/yourusername/project3",
-    live: "https://project3.com",
-    category: "*",
-  },
-  {
-    title: "Project 4",
-    description: "Coming Soon....",
-    image: "/project4.jpg",
-    github: "https://github.com/yourusername/project4",
-    live: "https://project4.com",
-    category: "*",
+    title: "AI Blogging",
+    description: "An academic full‑stack project demonstrating real‑time AI assisted content generation, streaming markdown rendering, and media enrichment. Built to showcase modern web engineering patterns (streaming, modular monorepo, API design, security hardening) in a compact, production‑deployable form.From empty prompt to a formatted illustrated article in seconds.",
+    image: "/project5.jpg",
+    github: "https://github.com/Ashrith-3108/AI-Blogging-site",
+    live: "https://beyond-horizon-dusky.vercel.app/",
+    category: "Web App",
   },
 ]
 
@@ -127,6 +135,19 @@ const Projects = () => {
             ))}
           </motion.div>
         </AnimatePresence>
+        {/* ADD VIEW MORE BUTTON HERE */}
+<div className="flex justify-center mt-12">
+  <motion.a
+    href="https://github.com/Ashrith-3108?tab=repositories"
+    target="_blank"
+    rel="noopener noreferrer"
+    whileHover={{ scale: 1.05 }}
+    whileTap={{ scale: 0.95 }}
+    className="px-6 py-3 bg-blue-500 text-white rounded-full shadow-lg hover:bg-blue-600"
+  >
+    View More Projects →
+  </motion.a>
+</div>
       </div>
     </section>
   )

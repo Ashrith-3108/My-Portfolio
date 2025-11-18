@@ -1,4 +1,4 @@
-import { FileText, Github, Linkedin } from "lucide-react"
+import { Github, Linkedin } from "lucide-react"
 
 const Footer = () => {
   return (
@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="mb-4 md:mb-0">
-            <p>&copy; {new Date().getFullYear()} Varikuntla Sai Manoj | All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} Vavillapally Ashrith | All rights reserved.</p>
           </div>
           <div className="flex space-x-4">
             <a
@@ -24,14 +24,6 @@ const Footer = () => {
               className="hover:text-blue-400"
             >
               <Linkedin />
-            </a>
-            <a
-              href="https://varikuntlasaimanojresume.tiiny.site/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-blue-400"
-            >
-              <FileText />
             </a>
 
           </div>

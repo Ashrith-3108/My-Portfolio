@@ -4,7 +4,7 @@ import { motion } from "framer-motion"
 import { Send } from "lucide-react"
 import { useRef, useState } from "react"
 import { useInView } from "react-intersection-observer"
-import { sendEmail } from "../actions/sendEmail"
+import { sendEmail } from "../actions/sendEmail"; // EmailJS server action
 
 const Contact = () => {
   const [ref, inView] = useInView({
@@ -29,7 +29,7 @@ const Contact = () => {
     setFormStatus({ type: null, message: "Sending..." })
 
     try {
-      const result = await sendEmail(formData)
+      const result = await sendEmail(formData) // now calls EmailJS backend
 
       if (result.success) {
         setFormStatus({ type: "success", message: "Message sent successfully! I will get back to you soon." })
@@ -59,6 +59,7 @@ const Contact = () => {
         >
           Get in Touch
         </motion.h2>
+
         <motion.form
           ref={formRef}
           initial={{ opacity: 0, y: 20 }}
@@ -81,9 +82,11 @@ const Contact = () => {
                 id="name"
                 name="name"
                 required
-                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
+                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 
+                focus:ring-blue-500 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
               />
             </div>
+
             <div className="mb-4">
               <label htmlFor="email" className="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">
                 Email
@@ -93,9 +96,11 @@ const Contact = () => {
                 id="email"
                 name="email"
                 required
-                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
+                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 
+                focus:ring-blue-500 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
               />
             </div>
+
             <div className="mb-4">
               <label htmlFor="message" className="block text-sm font-medium mb-2 text-gray-700 dark:text-gray-300">
                 Message
@@ -105,23 +110,29 @@ const Contact = () => {
                 name="message"
                 required
                 rows={4}
-                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
+                className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 
+                focus:ring-blue-500 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
               ></textarea>
             </div>
+
             <motion.button
               type="submit"
-              className="w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 transition-colors flex items-center justify-center"
+              className="w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 
+              transition-colors flex items-center justify-center"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
               Send Message
               <Send className="ml-2" size={20} />
             </motion.button>
+
             {formStatus.message && (
               <motion.p
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
-                className={`mt-4 text-center ${formStatus.type === "success" ? "text-green-500" : "text-red-500"}`}
+                className={`mt-4 text-center ${
+                  formStatus.type === "success" ? "text-green-500" : "text-red-500"
+                }`}
               >
                 {formStatus.message}
               </motion.p>
@@ -134,4 +145,3 @@ const Contact = () => {
 }
 
 export default Contact
-
